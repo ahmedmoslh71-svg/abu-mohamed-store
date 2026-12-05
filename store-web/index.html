@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>if(/AbuMohamedApp|Android.*(?:;\s*wv\)|Version\/4\.0)/i.test(navigator.userAgent)){document.documentElement.classList.add("android-store-app")}</script>
+<meta name="theme-color" content="#123d83">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<title>منظفات أبو محمد – السلمانية</title>
+<style>
+:root{--blue:#123d83;--blue2:#1763c7;--green:#079b39;--bg:#f2f7ff;--ink:#17233d;--grid-gap:13px;--card-radius:18px;--banner-height:clamp(150px,30vw,290px);--category-image-height:145px;--product-image-height:130px;--subcategory-image-height:105px}
+*{box-sizing:border-box}html{min-height:100%;overflow-y:scroll;scrollbar-gutter:stable}body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}html::-webkit-scrollbar,body::-webkit-scrollbar,#checkoutModal::-webkit-scrollbar,.checkout-card::-webkit-scrollbar{width:9px}html::-webkit-scrollbar-track,body::-webkit-scrollbar-track,#checkoutModal::-webkit-scrollbar-track,.checkout-card::-webkit-scrollbar-track{background:#e7eef8}html::-webkit-scrollbar-thumb,body::-webkit-scrollbar-thumb,#checkoutModal::-webkit-scrollbar-thumb,.checkout-card::-webkit-scrollbar-thumb{background:#8da9cc;border-radius:10px;border:2px solid #e7eef8}html::-webkit-scrollbar-thumb:hover,body::-webkit-scrollbar-thumb:hover,#checkoutModal::-webkit-scrollbar-thumb:hover,.checkout-card::-webkit-scrollbar-thumb:hover{background:#587eaf}
+header{width:100%;margin:0;padding:0;background:transparent;border:0;position:relative;overflow:hidden;line-height:0}
+.head,.brand,.hero-art{display:none!important}
+.hero-banner{display:block;width:100%;height:auto;max-height:500px;object-fit:contain;object-position:center;margin:0 auto;padding:0;border:0;position:relative;background:#eaf3ff}
+.wrap{max-width:1100px;margin:auto;padding:14px}
+/* البحث أسفل البانر */
+.store-nav{position:relative;z-index:5;width:100%;padding:10px clamp(8px,1.5vw,18px);background:linear-gradient(135deg,#123d83,#1763c7);box-shadow:0 4px 14px #123d8328}
+.store-nav .nav-search{display:block;width:100%;min-width:0;margin:0;padding:13px 16px;border:1px solid #d5e4f7;border-radius:14px;background:#fff;color:#17233d;font-size:16px;min-height:50px;box-shadow:0 3px 9px #071a3620}
+
+
+.bottom-dock{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:9px clamp(8px,2vw,18px) calc(9px + env(safe-area-inset-bottom));background:linear-gradient(135deg,#102d61f5,#174e9bf5);border-top:1px solid #ffffff35;box-shadow:0 -7px 24px #061a3d30;backdrop-filter:blur(14px)}
+.bottom-dock button{min-width:0;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:6px 4px;border:1px solid #ffffff35;border-radius:15px;background:#ffffff16;color:#fff;font-family:'Cairo','Noto Naskh Arabic',Tahoma,Arial,sans-serif;font-size:clamp(10px,2.6vw,13px);font-weight:800;line-height:1.25;white-space:nowrap;box-shadow:inset 0 1px #ffffff18;transition:transform .18s,background .18s}
+.bottom-dock button:active{transform:scale(.96);background:#ffffff30}.bottom-dock .dock-home{background:#fff;color:#123d83;border-color:#fff}.bottom-dock .dock-whatsapp{background:#079b39;border-color:#079b39}.dock-icon{font-family:Arial,sans-serif;font-size:21px;line-height:1}.bottom-dock .cart-count{position:absolute;top:3px;inset-inline-start:calc(50% + 12px);min-width:18px;height:18px;font-size:10px}.dock-cart{position:relative}
+body{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+@media(max-width:420px){.bottom-dock{gap:6px;padding-inline:7px}.bottom-dock button{min-height:55px;border-radius:12px;font-size:10px}.dock-icon{font-size:19px}}
+#connectionStatus{display:block;padding:9px 12px;margin:8px 0 12px;border-radius:9px;background:#f4f7fb;font-size:12px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--category-card-width,100%)),var(--category-card-width,100%)));justify-content:start;gap:var(--grid-gap)}
+.category{background:#fff;border:1px solid #d4e2f4;border-radius:var(--card-radius);overflow:hidden;box-shadow:0 3px 10px #173b7012;cursor:pointer}
+.category img{width:100%;height:var(--category-image-height);object-fit:cover;display:block;background:linear-gradient(135deg,#e7f5ff,#fff)}
+.category .placeholder{height:var(--category-image-height);display:grid;place-items:center;font-size:54px;background:linear-gradient(135deg,#e7f5ff,#fff)}
+.category h3{font-size:16px;text-align:center;margin:0;padding:12px 7px 14px;color:var(--blue)}
+h2{font-size:20px;color:var(--blue);margin:18px 0 12px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+button,.btn{border:0;border-radius:12px;padding:11px 14px;font-weight:bold;cursor:pointer;font-size:14px}
+.primary{background:var(--blue);color:white}.green{background:var(--green);color:white}.light{background:#e5efff;color:var(--blue)}
+.subcategory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--subcategory-card-width,48%)),var(--subcategory-card-width,48%)));justify-content:start;gap:var(--grid-gap);margin:10px 0 18px}.subcategory{background:#fff;border:1px solid #d4e2f4;border-radius:var(--card-radius);overflow:hidden;cursor:pointer;text-align:center}.subcategory img,.subcategory .placeholder{width:100%;height:var(--subcategory-image-height);object-fit:cover;display:grid;place-items:center;font-size:38px;height:var(--subcategory-image-height);background:#edf5ff}.subcategory h3{font-size:14px;color:var(--blue);margin:0;padding:10px 5px}.back-sub{margin:8px 0 12px}.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--product-card-width,48%)),var(--product-card-width,48%)));justify-content:start;gap:var(--grid-gap)}
+.product{background:white;border:1px solid #dce7f5;border-radius:var(--card-radius);overflow:hidden;padding-bottom:10px}
+.product img{width:100%;height:var(--product-image-height);object-fit:cover;background:#f4f8ff}.product h3{font-size:15px;margin:9px}.price{margin:0 9px 9px;color:var(--green);font-weight:bold}
+.product button{margin:0 9px}
+footer{position:sticky;bottom:0;background:var(--blue);color:white;display:flex;justify-content:center;gap:10px;padding:10px;box-shadow:0 -3px 12px #123d8322}
+footer button{flex:1;max-width:260px}
+.panel{background:#fff;border:1px solid #d7e4f4;border-radius:16px;padding:14px;margin:14px 0}
+input,textarea,select{font:inherit;border:1px solid #c9d8ea;border-radius:10px;padding:10px;width:100%;margin:5px 0 10px}
+label{font-weight:bold;font-size:14px}.hidden{display:none!important}.muted{color:#66758c;font-size:13px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.item-admin{display:flex;align-items:center;gap:10px;padding:9px;border-bottom:1px solid #e7edf5}
+.item-admin img{width:55px;height:45px;object-fit:cover;border-radius:8px}
+#checkoutModal{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;overflow-y:auto;overscroll-behavior:contain;padding:12px;background:#071a36aa;-webkit-overflow-scrolling:touch}
+#checkoutModal.hidden{display:none!important}
+#checkoutModal .checkout-card{width:min(100%,560px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;margin:auto;padding:clamp(14px,3vw,22px);border-radius:16px;box-shadow:0 16px 48px #061a3d55}
+#checkoutModal h2{margin:2px 0 12px;font-size:clamp(18px,4vw,21px)}
+#checkoutModal input,#checkoutModal textarea{margin-bottom:8px;padding:10px 12px}
+#checkoutModal .toolbar{position:sticky;bottom:-1px;background:#fff;padding:8px 0 2px;z-index:2}
+@media(max-width:480px){#checkoutModal{padding:8px;align-items:flex-start}#checkoutModal .checkout-card{width:100%;max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);padding:13px;border-radius:13px}#checkoutModal .toolbar button{flex:1}}
+
+/* تحديث بصري: شريط متحرك ثلاثي الأبعاد ومساحة متجر أوسع */
+.hero-banner{width:100%;height:clamp(180px,38vw,420px);max-height:none;object-fit:cover;object-position:center}
+.wrap{width:100%;max-width:none;margin:0;padding:clamp(10px,1.8vw,22px)}
+.store-nav{padding:12px clamp(10px,2vw,22px);box-shadow:0 5px 16px #123d8330}
+.store-nav .nav-search{min-height:58px;padding:15px 19px;border:2px solid #d6e5f8;border-radius:16px;font-size:clamp(17px,2vw,20px);font-weight:600;box-shadow:0 4px 12px #071a3622,inset 0 1px 2px #ffffff}
+
+.grid,.product-grid{gap:clamp(12px,1.5vw,18px)}
+.category h3{font-size:clamp(16px,1.8vw,18px)}
+.product h3{font-size:clamp(15px,1.7vw,17px);line-height:1.55}
+@media(max-width:600px){
+ .hero-banner{height:clamp(175px,48vw,260px)}
+ .wrap{padding:10px 8px}
+ .store-nav{padding:10px 9px}
+ .store-nav .nav-search{min-height:56px;font-size:17px}
+}
+
+/* بانر قابل للتحكم بدون قص أطراف الصورة */
+.hero-banner{width:var(--banner-width,100%);height:var(--banner-height,230px);max-width:100%;max-height:none;object-fit:contain;object-position:center;display:block;margin:0 auto;background:transparent}
+header{width:100%;overflow:hidden}
+/* مساحة صورة متحركة قابلة للتحكم من لوحة الإدارة */
+
+
+/* صورة الإعلان المتحركة بدل شريط النص */
+.promo-image-slot{display:none;position:relative;left:50%;transform:translateX(-50%);width:100vw;max-width:100vw;height:var(--promo-image-height,150px);min-height:0;margin:0;overflow:hidden;background:#eaf3ff;text-align:center;padding:0}
+.promo-image-slot.visible{display:block}
+.promo-image-slot img{display:block;width:100%;height:100%;max-width:none;object-fit:fill;object-position:center;margin:0;padding:0}
+
+/* ضبط بانر المتجر داخل تطبيق أندرويد فقط: إزالة الفراغين العلوي والسفلي مع الحفاظ على الصورة كاملة */
+.android-store-app header{display:block;width:100%;height:var(--app-banner-height,220px)!important;margin:0;padding:0;line-height:0;overflow:hidden}
+.android-store-app .hero-banner{display:block;width:100%;height:var(--app-banner-height,220px)!important;min-height:0;max-height:none;margin:0;padding:0;object-fit:var(--app-banner-fit,cover)!important;object-position:center;background:transparent}
+
+
+/* تحسين شامل لواجهة تطبيق أندرويد فقط: شاشة ممتدة بلا هوامش، وأقسام رأسية */
+.android-store-app,
+.android-store-app body{width:100%;max-width:100%;min-width:0;margin:0;padding:0;overflow-x:hidden;scrollbar-gutter:auto}
+.android-store-app body{padding-bottom:calc(78px + env(safe-area-inset-bottom));background:var(--bg)}
+.android-store-app html::-webkit-scrollbar,
+.android-store-app body::-webkit-scrollbar{width:0;height:0}
+.android-store-app header{width:100vw;margin:0;padding:0;border:0;border-radius:0;line-height:0}
+.android-store-app .hero-banner{width:100vw!important;max-width:100vw!important;height:var(--app-banner-height,220px)!important;min-height:0!important;max-height:none!important;object-fit:var(--app-banner-fit,cover)!important;display:block;margin:0;padding:0}
+.android-store-app .promo-image-slot{width:100vw;max-width:100vw;margin:0;padding:0;border:0;border-radius:0}
+.android-store-app .promo-image-slot img{width:100%;height:100%;object-fit:fill}
+.android-store-app .store-nav{width:100%;margin:0;padding:8px 10px;border-radius:0;box-shadow:none}
+.android-store-app .store-nav .nav-search{width:100%;min-height:49px;border-radius:11px}
+.android-store-app .wrap{width:100%;max-width:none;margin:0;padding:0 0 12px}
+.android-store-app #connectionStatus{display:none!important}
+.android-store-app #homeView{width:100%;margin:0;padding:0}
+.android-store-app #categoriesHeading,
+.android-store-app #productsArea>h2,
+.android-store-app #productsArea>h3{margin:14px 12px 10px}
+.android-store-app .grid#categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--category-card-width,100%)),var(--category-card-width,100%)));justify-content:start;gap:8px;width:100%;margin:0;padding:0}
+.android-store-app .grid#categories:not(.app-one-column){grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--category-card-width,48%)),var(--category-card-width,48%)))}
+.android-store-app .category{display:flex;flex-direction:row;align-items:center;width:100%;min-width:0;min-height:92px;margin:0;padding:0;border:0;border-bottom:1px solid #dce6f2;border-radius:0;box-shadow:none;background:#fff;text-align:right}
+.android-store-app .category img,
+.android-store-app .category .placeholder{flex:0 0 104px;width:104px;height:var(--category-image-height,92px);min-height:60px;object-fit:cover;border-radius:0}
+.android-store-app .category .placeholder{font-size:38px}
+.android-store-app .category h3{flex:1;min-width:0;margin:0;padding:12px 14px;text-align:right;font-size:16px;line-height:1.5}
+.android-store-app .subcategory-grid{grid-template-columns:minmax(0,1fr);gap:8px;margin:8px 0 14px;padding:0}
+.android-store-app .subcategory{display:flex;align-items:center;min-height:78px;width:100%;border:0;border-bottom:1px solid #dce6f2;border-radius:0;box-shadow:none;text-align:right}
+.android-store-app .subcategory img,
+.android-store-app .subcategory .placeholder{flex:0 0 88px;width:88px;height:var(--subcategory-image-height,78px);min-height:60px}
+.android-store-app .subcategory h3{flex:1;text-align:right;padding:10px 14px}
+.android-store-app .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;padding:0 8px}
+.android-store-app .product{border:1px solid #e1eaf5;border-radius:12px;box-shadow:0 2px 8px #173b700d}
+.android-store-app .product img{width:100%;height:var(--product-image-height,130px);object-fit:contain}
+.android-store-app .bottom-dock{inset-inline:0;width:100%;gap:5px;padding:7px 6px calc(7px + env(safe-area-inset-bottom));border-radius:0}
+.android-store-app .bottom-dock button{min-width:0;border-radius:10px;padding-inline:2px}
+.android-store-app .panel{margin:10px 8px;border-radius:12px}
+@media(max-width:360px){.android-store-app .category img,.android-store-app .category .placeholder{flex-basis:86px;width:86px}.android-store-app .category{min-height:80px}}
+
+
+/* FINAL LAYOUT REPAIR: full-bleed storefront + consistent banner sizing */
+html{scrollbar-gutter:auto!important;width:100%;max-width:100%;overflow-x:hidden}
+body{width:100%;max-width:100%;margin:0;padding-inline:0;overflow-x:hidden}
+header[aria-label="بانر المتجر"]{display:block;width:100%;height:var(--banner-height,clamp(150px,38vw,260px));margin:0;padding:0;overflow:hidden;line-height:0;background:#eaf3ff;border-radius:var(--banner-radius,0px)}
+html:not(.android-store-app) .hero-banner{display:block!important;width:var(--banner-width,100%)!important;max-width:100%!important;height:100%!important;max-height:none!important;min-height:0!important;margin:0 auto!important;padding:0!important;object-fit:var(--banner-fit,cover)!important;object-position:var(--banner-position-x,50%) var(--banner-position-y,50%)!important}
+html:not(.android-store-app) .promo-image-slot{left:auto;transform:none;width:100%!important;max-width:100%!important;margin:0!important;border:0!important;border-radius:var(--promo-radius,0px)!important}
+html:not(.android-store-app) .promo-image-slot img{display:block;width:100%!important;height:100%!important;max-width:100%!important;object-fit:var(--promo-fit,cover)!important;object-position:var(--promo-position-x,50%) var(--promo-position-y,50%)!important}
+main.wrap,.wrap{display:block;width:100%!important;max-width:none!important;margin:0!important;padding:0 0 12px!important}
+#homeView{width:100%;max-width:none;margin:0;padding:0}
+#categoriesHeading,#productsArea>h2,#productsArea>h3{margin:14px 12px 10px}
+#categories{width:100%;max-width:none;margin:0;padding:0}
+.store-nav{width:100%;margin:0;border-radius:0}
+.store-nav .nav-search{width:100%;max-width:none}
+/* Android app geometry is isolated from website variables and settings. */
+html.android-store-app header[aria-label="بانر المتجر"]{width:100%!important;height:var(--app-banner-height,220px)!important;margin:0!important;padding:0!important;border-radius:var(--app-banner-radius,0px)!important}
+html.android-store-app .hero-banner{width:var(--app-banner-width,100%)!important;max-width:100%!important;height:100%!important;object-fit:var(--app-banner-fit,cover)!important;object-position:var(--app-banner-position-x,50%) var(--app-banner-position-y,50%)!important;margin:0 auto!important}
+html.android-store-app .promo-image-slot{width:var(--app-promo-width,100%)!important;max-width:100%!important;height:var(--app-promo-height,150px)!important;min-height:0!important;margin:0 auto!important;border-radius:var(--app-promo-radius,0px)!important}
+html.android-store-app .promo-image-slot img{width:100%!important;height:100%!important;object-fit:var(--app-promo-fit,cover)!important;object-position:var(--app-promo-position-x,50%) var(--app-promo-position-y,50%)!important}
+.android-store-app main.wrap,.android-store-app .wrap{width:100%!important;max-width:none!important;margin:0!important;padding:0 0 12px!important}
+.android-store-app #homeView,.android-store-app #categories{width:100%!important;margin:0!important;padding:0!important}
+
+</style>
+</head>
+<body>
+<header aria-label="بانر المتجر"><img class="hero-banner" id="heroBanner" src="store-banner.png" alt="بانر متجر منظفات أبو محمد"></header>
+<div id="promoImageSlot" class="promo-image-slot" aria-label="صورة إعلانية متحركة"><img id="promoImage" alt="إعلان المتجر"></div>
+<nav class="store-nav" aria-label="البحث في المتجر"><input id="search" class="nav-search" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج" oninput="renderProducts()"></nav>
+<nav class="bottom-dock" aria-label="أزرار المتجر السفلية">
+<button type="button" class="dock-home" id="homeButton" onclick="goHome()"><span class="dock-icon" aria-hidden="true">⌂</span><span class="nav-word">الرئيسية</span></button>
+<button type="button" id="shareButton" onclick="shareApp()"><span class="dock-icon" aria-hidden="true">↗</span><span class="nav-word">مشاركة</span></button>
+<button type="button" class="dock-whatsapp" id="contactButton" onclick="contactWhatsApp()"><span class="dock-icon" aria-hidden="true">☏</span><span class="nav-word">واتس</span></button>
+<button type="button" class="dock-cart" id="cartButton" onclick="openCheckout()"><span class="dock-icon" aria-hidden="true">🛒</span><span class="nav-word">سلة الطلبات</span><span id="cartCount" class="cart-count">0</span></button>
+<a id="downloadAppBtn" class="hidden" target="_blank" rel="noopener">تحميل التطبيق</a><button id="adminButton" class="hidden" onclick="adminLogin()">لوحة التحكم</button>
+</nav>
+<main class="wrap">
+  <p id="connectionStatus" class="muted" role="status" aria-live="polite">جاري الاتصال بالمتجر...</p>
+  <section id="homeView">
+    <h2 id="categoriesHeading">أقسام المتجر</h2>
+    <div id="categories" class="grid"></div>
+    <div id="productsArea"></div>
+  </section>
+  <section id="adminView" class="hidden">
+    <h2>لوحة التحكم</h2>
+    <p class="muted">تُعرض الأقسام والمنتجات من قاعدة بيانات المتجر. إدارة الإضافات والتعديلات عبر الأجهزة تحتاج إعداد دخول آمن وصلاحيات كتابة قبل تفعيلها.</p>
+    <div class="panel">
+      <h3>إضافة / تعديل قسم</h3>
+      <label>اسم القسم</label><input id="catName" placeholder="اسم القسم">
+      <label>صورة القسم</label><input id="catImage" type="file" accept="image/*">
+      <button class="primary" onclick="saveCategory()">حفظ القسم</button>
+      <div id="catAdminList"></div>
+    </div>
+    <div class="panel">
+      <h3>إضافة منتج</h3>
+      <label>القسم</label><select id="productCat"></select>
+      <label>اسم المنتج</label><input id="productName" placeholder="اسم المنتج">
+      <div class="row"><div><label>السعر بالجنيه</label><input id="productPrice" type="number" min="0" step="0.01"></div><div><label>الكمية (اختياري)</label><input id="productQty" type="number" min="0"></div></div>
+      <label>صورة المنتج</label><input id="productImage" type="file" accept="image/*">
+      <label>وصف (اختياري)</label><textarea id="productDesc" rows="2"></textarea>
+      <button class="primary" onclick="saveProduct()">إضافة المنتج</button>
+      <div id="productAdminList"></div>
+    </div>
+    <div class="panel">
+      <h3>إعدادات التواصل</h3>
+      <p>رقم واتساب المعتمد: <b dir="ltr">201016980935</b></p>
+      <button class="light" onclick="shareApp()">مشاركة التطبيق</button>
+    </div>
+  </section>
+<section id="checkoutModal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><div class="panel checkout-card"><h2 id="checkoutTitle">إتمام الطلب</h2><div id="cartLines"></div><p><b>الإجمالي: <span id="cartTotal">0</span> جنيه</b></p><form id="checkoutForm"><label id="lblCustomerName">الاسم</label><input id="customerName" required maxlength="120"><label id="lblCustomerPhone">رقم الموبايل</label><input id="customerPhone" required type="tel" maxlength="30"><label id="lblWhatsappPhone">رقم موبايل واتساب للتواصل</label><input id="whatsappPhone" type="tel" maxlength="30"><label><input id="sameWhatsapp" type="checkbox" style="width:auto"> رقم الواتساب هو نفس رقم الموبايل</label><label id="lblAddress">العنوان بالتفصيل</label><textarea id="customerAddress" required maxlength="500"></textarea><label id="lblNotes">الملاحظات</label><textarea id="orderNotes" maxlength="1000"></textarea><div id="customOrderFields"></div><div class="toolbar"><button class="green" type="submit" id="submitOrder">إرسال الطلب</button><button class="light" type="button" onclick="closeCheckout()">إلغاء</button></div></form><p id="checkoutStatus" class="muted" role="status"></p></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = 'https://srxxqxsdxbkzeqnwlrpg.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_YzFvcswQHzMiNBIl435rnw_whLXXSYs';
+const supabaseClient = window.supabase?.createClient ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY) : null;
+const STORAGE_BUCKET = 'store-images';
+const WHATSAPP='201016980935';let activeWhatsapp=WHATSAPP,activeStoreName='منظفات أبو محمد';
+const names=['مساحيق عاديه','مساحيق اتوماتيك','منظفات غسيل','منظفات منزليه','معطرات','مستلزمات نسائيه','صابون وشاور استحمام','مستحضرات تجميل','مبيدات حشريه','مناديل وورقيات','حفاضات اطفال','سوائل','منتجات أخرى','مقاشات وادوات تنظيف'];
+const icons=['🧺','🫧','🧴','🧹','🌸','🧼','🛁','💄','🦟','🧻','👶','🧪','🛍️','🧽'];
+let categories=JSON.parse(localStorage.getItem('abm_categories')||'null')||names.map((name,i)=>({name,image:'',icon:icons[i]}));
+let products=JSON.parse(localStorage.getItem('abm_products')||'[]');
+let activeCategory=-1,activeSubcategory=null,subcategories=[],cart=[],orderFormSettings={customer_name_label:'الاسم',customer_phone_label:'رقم الموبايل',whatsapp_phone_label:'رقم موبايل واتساب للتواصل',address_label:'العنوان بالتفصيل',notes_label:'الملاحظات',submit_label:'إرسال الطلب',same_whatsapp_label:'رقم الواتساب هو نفس رقم الموبايل',whatsapp_phone_visible:true,whatsapp_phone_required:false,address_visible:true,address_required:true,notes_visible:true,notes_required:false,same_whatsapp_visible:true,success_message:'تم إرسال طلبك بنجاح. شكرًا لك.'};
+const $=id=>document.getElementById(id);
+function persist(){localStorage.setItem('abm_categories',JSON.stringify(categories));localStorage.setItem('abm_products',JSON.stringify(products))}
+function fileData(file){return new Promise(resolve=>{if(!file)return resolve('');let r=new FileReader();r.onload=()=>resolve(r.result);r.readAsDataURL(file)})}
+function setConnectionStatus(message, isError=false){
+ const el=$('connectionStatus');
+ if(!el)return;
+ el.textContent=message;
+ el.style.color=isError?'#a12b2b':'#52657f';
+}
+function publicImageUrl(value, folder='categories'){
+ if(!value)return '';
+ if(/^https?:\/\//i.test(value))return value;
+ let path=String(value).replace(/^\/+/, '');
+ if(!path.startsWith('categories/') && !path.startsWith('products/') && !path.startsWith('subcategories/') && !path.startsWith('branding/'))path=folder+'/'+path;
+ const result=supabaseClient?.storage.from(STORAGE_BUCKET).getPublicUrl(path);
+ return result?.data?.publicUrl || '';
+}
+const IS_ANDROID_APP=document.documentElement.classList.contains('android-store-app')||/AbuMohamedApp|Android.*(?:;\s*wv\)|Version\/4\.0)/i.test(navigator.userAgent);
+if(IS_ANDROID_APP)document.documentElement.classList.add('android-store-app');
+function applyStoreSettings(d){
+ if(!d)return;
+ activeStoreName=d.store_name||activeStoreName;activeWhatsapp=(d.whatsapp_phone||WHATSAPP).replace(/\D/g,'')||WHATSAPP;
+ document.title=activeStoreName+(d.location_text?' – '+d.location_text:'');
+ if($('storeTitle'))$('storeTitle').textContent=activeStoreName;if($('storeLocation'))$('storeLocation').textContent=d.location_text||'';if($('storePhone'))$('storePhone').textContent=d.contact_phone||'';if($('storeDescription'))$('storeDescription').textContent=d.description||'';
+ // صورة البانر والألوان والأبعاد تخص واجهة الموقع فقط؛ التطبيق له جدول مستقل.
+ if(!IS_ANDROID_APP){
+  if(d.banner_url){const banner=publicImageUrl(d.banner_url,'branding');if(banner)$('heroBanner').src=banner}
+  const root=document.documentElement.style;
+  for(const [key,varName] of [['primary_color','--app-blue'],['primary_color','--app-blue2'],['secondary_color','--app-green'],['background_color','--app-bg']])if(d[key])root.setProperty(varName,d[key]);
+  if(d.font_family)document.body.style.fontFamily=d.font_family;
+  for(const [key,varName] of [['banner_height','--banner-height'],['product_image_height','--product-image-height'],['category_image_height','--category-image-height'],['subcategory_image_height','--subcategory-image-height'],['card_radius','--card-radius'],['grid_gap','--grid-gap']])if(Number.isFinite(Number(d[key])))root.setProperty(varName,Number(d[key])+'px');for(const [key,varName] of [['category_card_width','--app-category-card-width'],['subcategory_card_width','--app-subcategory-card-width'],['product_card_width','--app-product-card-width']])if(Number.isFinite(Number(d[key])))root.setProperty(varName,Math.max(25,Math.min(100,Number(d[key])))+'%');
+  if(Number.isFinite(Number(d.banner_width)))root.setProperty('--banner-width',Math.max(50,Math.min(100,Number(d.banner_width)))+'%');root.setProperty('--banner-fit',d.banner_fit||'cover');root.setProperty('--banner-position-x',(Number(d.banner_position_x??50))+'%');root.setProperty('--banner-position-y',(Number(d.banner_position_y??50))+'%');root.setProperty('--banner-radius',(Number(d.banner_radius??0))+'px');root.setProperty('--promo-fit',d.promo_image_fit||'cover');root.setProperty('--promo-position-x',(Number(d.promo_position_x??50))+'%');root.setProperty('--promo-position-y',(Number(d.promo_position_y??50))+'%');root.setProperty('--promo-radius',(Number(d.promo_radius??0))+'px');
+  if($('search'))$('search').classList.toggle('hidden',d.show_search===false);
+  const promoImage=$('promoImage'),promoSlot=$('promoImageSlot');if(promoSlot&&promoImage){const promoUrl=d.promo_image_url?publicImageUrl(d.promo_image_url,'branding'):'';const showPromo=d.promo_image_enabled!==false&&!!promoUrl;promoSlot.classList.toggle('visible',showPromo);if(showPromo&&promoImage.src!==promoUrl)promoImage.src=promoUrl;if(Number.isFinite(Number(d.promo_image_height)))root.setProperty('--promo-image-height',Math.max(80,Math.min(600,Number(d.promo_image_height)))+'px')}
+ }
+ const dl=$('downloadAppBtn');if(dl){const valid=!!d.app_download_enabled&&/^https:\/\//i.test(d.app_download_url||'');dl.classList.toggle('hidden',!valid);if(valid){dl.href=d.app_download_url;dl.textContent=d.app_download_label||'تحميل التطبيق'}}
+ if($('categoriesHeading'))$('categoriesHeading').textContent=d.categories_heading||'أقسام المتجر';
+ for(const [id,key,labelKey,fallback] of [['cartButton','show_cart_button','cart_button_label','سلة الطلبات'],['contactButton','show_contact_button','contact_button_label','واتس'],['shareButton','show_share_button','share_button_label','مشاركة'],['adminButton','show_admin_button','admin_button_label','لوحة التحكم']])if($(id)){ $(id).classList.toggle('hidden',d[key]===false||(!Object.prototype.hasOwnProperty.call(d,key)&&id==='adminButton'));const label=$(id).querySelector('.nav-word');if(label)label.textContent=d[labelKey]||fallback;else $(id).textContent=d[labelKey]||fallback; }
+}
+async function applyAppSettings(){
+ if(!IS_ANDROID_APP||!supabaseClient)return;
+ const {data,error}=await supabaseClient.from('app_settings').select('settings').eq('id',1).maybeSingle();if(error){console.warn('app_settings read error:',error.message);return}const d=data?.settings||{};const root=document.documentElement.style;root.setProperty('--blue',d.primary_color||'#123d83');root.setProperty('--blue2',d.primary_color||'#123d83');root.setProperty('--green',d.secondary_color||'#079b39');root.setProperty('--bg',d.background_color||'#f2f7ff');
+ for(const [key,varName] of [['primary_color','--blue'],['primary_color','--blue2'],['secondary_color','--green'],['background_color','--bg']])if(d[key])root.setProperty(varName,d[key]);
+ for(const [key,varName] of [['banner_height','--app-banner-height'],['category_image_height','--category-image-height'],['product_image_height','--product-image-height'],['subcategory_image_height','--subcategory-image-height'],['card_radius','--card-radius'],['grid_gap','--grid-gap'],['promo_image_height','--app-promo-height']])if(Number.isFinite(Number(d[key])))root.setProperty(varName,Number(d[key])+'px');for(const [key,varName] of [['category_card_width','--category-card-width'],['subcategory_card_width','--subcategory-card-width'],['product_card_width','--product-card-width']])if(Number.isFinite(Number(d[key])))root.setProperty(varName,Math.max(25,Math.min(100,Number(d[key])))+'%');root.setProperty('--app-banner-fit',d.banner_fit||'cover');root.setProperty('--app-banner-width',(Number(d.banner_width??100))+'%');root.setProperty('--app-banner-position-x',(Number(d.banner_position_x??50))+'%');root.setProperty('--app-banner-position-y',(Number(d.banner_position_y??50))+'%');root.setProperty('--app-banner-radius',(Number(d.banner_radius??0))+'px');root.setProperty('--app-promo-fit',d.promo_image_fit||'cover');root.setProperty('--app-promo-width',(Number(d.promo_image_width??100))+'%');root.setProperty('--app-promo-position-x',(Number(d.promo_position_x??50))+'%');root.setProperty('--app-promo-position-y',(Number(d.promo_position_y??50))+'%');root.setProperty('--app-promo-radius',(Number(d.promo_radius??0))+'px');
+ const hero=$('heroBanner');if(hero&&d.banner_url){const src=publicImageUrl(d.banner_url,'branding');if(src)hero.src=src}if(hero){hero.style.height=Math.max(80,Math.min(600,Number(d.banner_height)||220))+'px';hero.style.objectFit=d.banner_fit==='contain'?'contain':'cover';hero.style.width=(Number(d.banner_width??100))+'%';hero.style.objectPosition=(Number(d.banner_position_x??50))+'% '+(Number(d.banner_position_y??50))+'%'}
+ const slot=$('promoImageSlot'),img=$('promoImage');if(slot&&img){const src=d.promo_image_url?publicImageUrl(d.promo_image_url,'branding'):'';const visible=d.promo_image_enabled!==false&&!!src;slot.classList.toggle('visible',visible);if(visible&&img.src!==src)img.src=src;if(slot){slot.style.height=Math.max(80,Math.min(600,Number(d.promo_image_height)||150))+'px';slot.style.width=(Number(d.promo_image_width??100))+'%';img.style.objectFit=d.promo_image_fit||'cover';img.style.objectPosition=(Number(d.promo_position_x??50))+'% '+(Number(d.promo_position_y??50))+'%'}}
+ if($('categories'))$('categories').classList.toggle('app-one-column',d.categories_one_column!==false);if($('search'))$('search').classList.toggle('hidden',d.show_search===false);for(const [id,key] of [['cartButton','show_cart_button'],['contactButton','show_contact_button'],['shareButton','show_share_button'],['adminButton','show_admin_button']])if($(id))$(id).classList.toggle('hidden',d[key]===false||(!Object.prototype.hasOwnProperty.call(d,key)&&id==='adminButton'));
+}
+
+async function loadSupabaseStore(){
+ if(!supabaseClient){
+   setConnectionStatus('تعذر تحميل مكتبة الاتصال. تأكد من اتصال الإنترنت ثم أعد فتح المتجر.', true);
+   renderCategories();renderProducts();return;
+ }
+ setConnectionStatus('جاري تحميل الأقسام والمنتجات من قاعدة البيانات...');
+ try{
+   let storeSettingsLoadWarning='';try{const settingsResult=await supabaseClient.from('store_settings').select('*').eq('id',1).maybeSingle();if(settingsResult.error){storeSettingsLoadWarning='تعذر تحميل إعدادات شكل المتجر: '+settingsResult.error.message;console.error('store_settings read error:',settingsResult.error)}else if(settingsResult.data){applyStoreSettings(settingsResult.data)}else{storeSettingsLoadWarning='لم يتم العثور على سجل إعدادات المتجر (id=1).'}}catch(settingsError){storeSettingsLoadWarning='تعذر قراءة إعدادات المتجر: '+(settingsError?.message||String(settingsError));console.error('store_settings read exception:',settingsError)}
+   if(IS_ANDROID_APP){try{await applyAppSettings()}catch(appSettingsError){console.warn('تعذر تحميل إعدادات التطبيق المستقلة:',appSettingsError)}}
+   const [catResult, subResult, productResult]=await Promise.all([
+     supabaseClient.from('categories').select('id,name,sort_order,image_url').order('sort_order'),
+     supabaseClient.from('subcategories').select('id,category_id,name,sort_order,image_url,is_active').eq('is_active',true).order('sort_order'),
+     supabaseClient.from('products').select('id,category_id,subcategory_id,name,description,price,image_url,is_available').eq('is_available',true).order('created_at',{ascending:false})
+   ]);
+   if(catResult.error)throw catResult.error;
+   try{const tr=await supabaseClient.from('order_form_templates').select('settings').eq('is_active',true).limit(1).maybeSingle();if(!tr.error&&tr.data?.settings){orderFormSettings={...orderFormSettings,...tr.data.settings};applyOrderLabels()}else{const sr=await supabaseClient.from('order_form_settings').select('*').eq('id',1).maybeSingle();if(!sr.error&&sr.data){orderFormSettings={...orderFormSettings,...sr.data};applyOrderLabels()}}}catch(_){try{const sr=await supabaseClient.from('order_form_settings').select('*').eq('id',1).maybeSingle();if(!sr.error&&sr.data){orderFormSettings={...orderFormSettings,...sr.data};applyOrderLabels()}}catch(__){}}
+   if(subResult.error)throw subResult.error;
+   if(productResult.error)throw productResult.error;
+   if(Array.isArray(catResult.data) && catResult.data.length){
+     categories=catResult.data.map((c,i)=>({id:c.id,name:c.name,image:publicImageUrl(c.image_url),icon:icons[i%icons.length]}));
+     subcategories=(subResult.data||[]).map(s=>({id:s.id,categoryId:s.category_id,name:s.name,image:publicImageUrl(s.image_url,'subcategories')}));
+     products=(productResult.data||[]).map(p=>({
+       id:p.id,name:p.name,price:Number(p.price||0),cat:categories.findIndex(c=>c.id===p.category_id),
+       subcategoryId:p.subcategory_id||null,image:publicImageUrl(p.image_url,'products'),desc:p.description||''
+     })).filter(p=>p.cat>=0);
+     renderCategories();renderProducts();
+     setConnectionStatus(storeSettingsLoadWarning||('متصل بقاعدة البيانات: '+categories.length+' قسم رئيسي و'+subcategories.length+' قسم فرعي و'+products.length+' منتج.'),!!storeSettingsLoadWarning);
+   }else{
+     setConnectionStatus('تم الاتصال بقاعدة البيانات، لكن لم تصل أي سجلات من جدول الأقسام. تحقق من صلاحيات SELECT (RLS) أو أن الجدول المقروء هو الصحيح.',true);
+     renderCategories();renderProducts();
+   }
+ }catch(error){
+   console.error('Supabase load error:',error);
+   setConnectionStatus('تعذر تحميل البيانات من Supabase. راجع صلاحيات القراءة (RLS) وإعدادات Data API. لم يتم حذف أي بيانات محفوظة على هذا الجهاز.',true);
+   renderCategories();renderProducts();
+ }
+}
+function renderCategories(){
+ $('categories').innerHTML=categories.map((c,i)=>`<article class="category" onclick="openCategory(${i})">${c.image?`<img src="${c.image}">`:`<div class="placeholder">${c.icon||'🧴'}</div>`}<h3>${esc(c.name)}</h3></article>`).join('');
+ if($('productCat'))$('productCat').innerHTML=categories.map((c,i)=>`<option value="${i}">${esc(c.name)}</option>`).join('');
+ if($('catAdminList'))$('catAdminList').innerHTML=categories.map((c,i)=>`<div class="item-admin">${c.image?`<img src="${c.image}">`:`<span>${c.icon||'🧴'}</span>`}<b>${esc(c.name)}</b><button class="light" onclick="changeCategoryImage(${i})">تغيير الصورة</button></div>`).join('');
+}
+function goHome(){activeCategory=-1;activeSubcategory=null;if($('search'))$('search').value='';renderCategories();renderProducts();$('homeView').scrollIntoView({behavior:'smooth',block:'start'})}
+function openCategory(i){activeCategory=i;activeSubcategory=null;renderCategories();renderProducts();$('productsArea').scrollIntoView({behavior:'smooth'})}
+function openSubcategory(id){activeSubcategory=id;renderProducts();$('productsArea').scrollIntoView({behavior:'smooth'})}
+function renderProducts(){
+ const q=$('search').value.trim().toLowerCase();
+ let list=products.filter(p=>(activeCategory<0||p.cat===activeCategory)&&(activeSubcategory===null||p.subcategoryId===activeSubcategory)&&(!q||(p.name+' '+(p.desc||'')).toLowerCase().includes(q)));
+ let heading=activeCategory>=0?esc(categories[activeCategory]?.name||'المنتجات'):'المنتجات';
+ let subCards='';
+ if(activeCategory>=0&&activeSubcategory===null){
+   const children=subcategories.filter(s=>s.categoryId===categories[activeCategory]?.id);
+   if(children.length)subCards='<h3>الأقسام الفرعية</h3><div class="subcategory-grid">'+children.map(s=>`<article class="subcategory" onclick="openSubcategory('${s.id}')">${s.image?`<img src="${s.image}" alt="">`:'<div class="placeholder">🧴</div>'}<h3>${esc(s.name)}</h3></article>`).join('')+'</div>';
+ }
+ let directOrSelected=list.filter(p=>activeSubcategory!==null||activeCategory<0||!p.subcategoryId);
+ let title=activeSubcategory!==null?`<h2>${heading} / ${esc(subcategories.find(s=>s.id===activeSubcategory)?.name||'القسم الفرعي')}</h2><button class="light back-sub" onclick="openCategory(${activeCategory})">رجوع للقسم الرئيسي</button>`:`<h2>${heading}</h2>`;
+ $('productsArea').innerHTML=title+subCards+(activeCategory>=0&&activeSubcategory===null&&directOrSelected.length?'<h3>منتجات مباشرة في هذا القسم</h3>':'')+`<div class="product-grid">${directOrSelected.map(p=>`<article class="product">${p.image?`<img src="${p.image}">`:`<div class="placeholder">🧴</div>`}<h3>${esc(p.name)}</h3><p class="price">${Number(p.price).toFixed(2)} جنيه</p><button class="green" onclick="addCart(${products.indexOf(p)})">أضف للسلة</button></article>`).join('')}</div>`+(!subCards&&!directOrSelected.length?'<p class="muted">لا توجد منتجات مضافة حاليًا في هذا القسم.</p>':'');
+}
+function updateCartCount(){const count=cart.reduce((sum,p)=>sum+Number(p.quantity||0),0);if($('cartCount'))$('cartCount').textContent=String(count)}
+function addCart(i){const p=products[i];if(!p)return;const found=cart.find(x=>x.id===p.id);if(found)found.quantity++;else cart.push({...p,quantity:1});updateCartCount();alert('تمت إضافة المنتج للسلة.');}
+function openCheckout(){if(!cart.length){alert('السلة فارغة. أضف منتجات أولًا.');return}renderCart();$('checkoutModal').classList.remove('hidden');document.body.style.overflow='hidden';setTimeout(()=>$('customerName')?.focus({preventScroll:true}),40)}
+function closeCheckout(){$('checkoutModal').classList.add('hidden');document.body.style.overflow=''}
+function renderCart(){const total=cart.reduce((s,p)=>s+Number(p.price||0)*p.quantity,0);$('cartLines').innerHTML=cart.map((p,i)=>`<div class="item-admin"><span style="flex:1">${esc(p.name)} · ${Number(p.price).toFixed(2)} جنيه</span><button type="button" class="light" onclick="changeCartQty(${i},-1)">−</button><b>${p.quantity}</b><button type="button" class="light" onclick="changeCartQty(${i},1)">+</button><button type="button" class="light" onclick="removeCart(${i})">حذف</button></div>`).join('');$('cartTotal').textContent=total.toFixed(2)}
+function changeCartQty(i,d){if(!cart[i])return;cart[i].quantity+=d;if(cart[i].quantity<1)cart.splice(i,1);updateCartCount();if(!cart.length){closeCheckout();return}renderCart()}
+function removeCart(i){cart.splice(i,1);updateCartCount();if(!cart.length){closeCheckout();return}renderCart()}
+function renderCheckoutCustomFields(){const host=$('customOrderFields');if(!host)return;const fields=Array.isArray(orderFormSettings.custom_fields)?orderFormSettings.custom_fields:[];host.innerHTML=fields.filter(f=>f&&f.visible!==false&&f.label).map(f=>{const id=String(f.id||'').replace(/[^a-zA-Z0-9_-]/g,'');if(!id)return '';const required=f.required?'required':'';const label=esc(f.label);if(f.type==='textarea')return `<label for="custom_${id}">${label}${f.required?' *':''}</label><textarea id="custom_${id}" data-custom-field-id="${id}" data-custom-field-label="${label}" ${required} maxlength="1000"></textarea>`;const type=['tel','number','email'].includes(f.type)?f.type:'text';return `<label for="custom_${id}">${label}${f.required?' *':''}</label><input id="custom_${id}" type="${type}" data-custom-field-id="${id}" data-custom-field-label="${label}" ${required} maxlength="250">`}).join('')}
+function collectCustomOrderFields(){const values={};document.querySelectorAll('[data-custom-field-id]').forEach(el=>{const value=el.value.trim();if(value)values[el.dataset.customFieldId]={label:el.dataset.customFieldLabel||'',value}});return values}
+function applyOrderLabels(){renderCheckoutCustomFields();const pairs=[['lblCustomerName','customer_name_label'],['lblCustomerPhone','customer_phone_label'],['lblWhatsappPhone','whatsapp_phone_label'],['lblAddress','address_label'],['lblNotes','notes_label']];for(const [id,key] of pairs)if($(id))$(id).textContent=orderFormSettings[key]||' ';if($('sameWhatsapp'))$('sameWhatsapp').parentElement.lastChild.textContent=' '+(orderFormSettings.same_whatsapp_label||'');const fields=[['lblWhatsappPhone','whatsappPhone','whatsapp_phone_visible','whatsapp_phone_required'],['lblAddress','customerAddress','address_visible','address_required'],['lblNotes','orderNotes','notes_visible','notes_required']];for(const [labelId,inputId,visibleKey,requiredKey] of fields){const visible=orderFormSettings[visibleKey]!==false;$(labelId).classList.toggle('hidden',!visible);$(inputId).classList.toggle('hidden',!visible);$(inputId).required=visible&&!!orderFormSettings[requiredKey]}if($('sameWhatsapp'))$('sameWhatsapp').parentElement.classList.toggle('hidden',orderFormSettings.same_whatsapp_visible===false);if($('submitOrder'))$('submitOrder').textContent=orderFormSettings.submit_label||'إرسال الطلب'}
+$('sameWhatsapp').addEventListener('change',()=>{if($('sameWhatsapp').checked){$('whatsappPhone').value=$('customerPhone').value;$('whatsappPhone').readOnly=true}else $('whatsappPhone').readOnly=false});$('customerPhone').addEventListener('input',()=>{if($('sameWhatsapp').checked)$('whatsappPhone').value=$('customerPhone').value});
+$('checkoutForm').addEventListener('submit',async e=>{e.preventDefault();if(!supabaseClient)return alert('الاتصال بقاعدة البيانات غير متاح.');const customer_name=$('customerName').value.trim(),customer_phone=$('customerPhone').value.trim(),whatsapp_phone=$('whatsappPhone').value.trim()||customer_phone,customer_address=$('customerAddress').value.trim(),notes=$('orderNotes').value.trim();if(!customer_name||!customer_phone||(orderFormSettings.address_visible!==false&&orderFormSettings.address_required!==false&&!customer_address)||(orderFormSettings.whatsapp_phone_visible!==false&&orderFormSettings.whatsapp_phone_required&&!whatsapp_phone)||(orderFormSettings.notes_visible!==false&&orderFormSettings.notes_required&&!notes))return alert('أكمل الخانات المطلوبة قبل إرسال الطلب.');const items=cart.map(p=>({product_id:p.id||null,name:p.name,quantity:p.quantity,unit_price:Number(p.price),line_total:Number(p.price)*p.quantity}));const custom_fields=collectCustomOrderFields();const total=items.reduce((s,x)=>s+x.line_total,0);$('submitOrder').disabled=true;$('checkoutStatus').textContent='جاري إرسال الطلب...';try{const {error}=await supabaseClient.from('orders').insert({customer_name,customer_phone,whatsapp_phone,customer_address,items,total,notes,custom_fields,status:'new'});if(error)throw error;cart=[];updateCartCount();$('checkoutForm').reset();closeCheckout();alert(orderFormSettings.success_message||'تم إرسال طلبك بنجاح. شكرًا لك.')}catch(err){$('checkoutStatus').textContent='تعذر إرسال الطلب: '+err.message}finally{$('submitOrder').disabled=false}});
+function contactWhatsApp(){
+ let msg=cart.length?'طلب من تطبيق منظفات أبو محمد:%0A'+cart.map(p=>encodeURIComponent(p.name+' - '+p.price+' جنيه')).join('%0A'):'مرحبًا، أريد الاستفسار عن منتجات منظفات أبو محمد.';
+ let url='https://wa.me/'+activeWhatsapp+'?text='+msg.replace('منظفات أبو محمد',encodeURIComponent(activeStoreName));window.open(url,'_blank');
+}
+async function shareApp(){if(navigator.share){try{await navigator.share({title:activeStoreName,text:'تفضل بزيارة متجر '+activeStoreName});}catch(e){}}else{alert('بعد نشر التطبيق سنضع هنا رابط التحميل المباشر للمشاركة.');}}
+function adminLogin(){window.location.href='admin.html'}
+function closeAdmin(){$('adminView').classList.add('hidden');$('homeView').classList.remove('hidden')}
+async function saveCategory(){let n=$('catName').value.trim();if(!n)return alert('اكتب اسم القسم');let img=await fileData($('catImage').files[0]);categories.push({name:n,image:img,icon:'🧴'});persist();$('catName').value='';$('catImage').value='';renderCategories()}
+async function changeCategoryImage(i){let input=document.createElement('input');input.type='file';input.accept='image/*';input.onchange=async()=>{let img=await fileData(input.files[0]);if(img){categories[i].image=img;persist();renderCategories()}};input.click()}
+async function saveProduct(){let name=$('productName').value.trim(),price=$('productPrice').value,cat=Number($('productCat').value);if(!name||price==='')return alert('أدخل اسم المنتج والسعر');let image=await fileData($('productImage').files[0]);products.push({name,price:Number(price),cat,image,qty:$('productQty').value,desc:$('productDesc').value});persist();$('productName').value='';$('productPrice').value='';$('productQty').value='';$('productDesc').value='';$('productImage').value='';renderProducts();renderAdminProducts()}
+function renderAdminProducts(){$('productAdminList').innerHTML=products.map((p,i)=>`<div class="item-admin">${p.image?`<img src="${p.image}">`:'🧴'}<span style="flex:1"><b>${esc(p.name)}</b><br><small>${p.price} جنيه</small></span><button class="light" onclick="editProduct(${i})">تعديل</button><button class="light" onclick="deleteProduct(${i})">حذف</button></div>`).join('')}
+function editProduct(i){let n=prompt('اسم المنتج',products[i].name);if(n===null)return;let pr=prompt('السعر بالجنيه',products[i].price);if(pr===null)return;products[i].name=n;products[i].price=Number(pr);persist();renderProducts();renderAdminProducts()}
+function deleteProduct(i){products.splice(i,1);persist();renderProducts();renderAdminProducts()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+renderCategories();renderProducts();
+loadSupabaseStore();
+</script>
+</body></html>

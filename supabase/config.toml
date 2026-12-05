@@ -1,0 +1,2 @@
+[functions.manage-store-staff]
+verify_jwt = true

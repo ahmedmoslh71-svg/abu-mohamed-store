@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "33396074429",
+    "project_id": "abo-mohamed-astor",
+    "storage_bucket": "abo-mohamed-astor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33396074429:android:5e4707a9c3c63260a254d4",
+        "android_client_info": {
+          "package_name": "com.abumohamed.store"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsx1ZGu-y1QQNTm40UfCtpN2iKvaeYqlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
